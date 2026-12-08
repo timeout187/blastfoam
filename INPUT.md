@@ -238,3 +238,10 @@ Verification and validation results as compared to those published by Zheng et. 
 ![Verification plots compared with Zheng](media/zheng-blastfoam-validation.png)
 
 
+
+
+## Explosion Simulation Lab for Windows (independent companion program)
+
+This fork adds one thing to blastFoam and changes nothing in it: a pointer to **Explosion Simulation Lab**, an independent Windows desktop program for explosives safety, teaching and research, with a graphical interface in which the site is sketched to scale. It follows physical models and numerical methods documented in the blastFoam User Guide with a solver of its own; it contains no blastFoam or OpenFOAM code, is not a Windows build of blastFoam, covers only part of what blastFoam does, and is not affiliated with or endorsed by Synthetik Applied Technologies. All credit for blastFoam belongs to its authors.
+
+Explosion Simulation Lab: Copyright (c) 2026 International Network Hosting, LLC (INHo.st). Developer: Hasan Ahmed. The program is proprietary; the installer and its manual are in the [releases of this fork](../../releases). See [EXPLOSION_SIMULATION_LAB.md](EXPLOSION_SIMULATION_LAB.md) for what it covers and for the full credits.
