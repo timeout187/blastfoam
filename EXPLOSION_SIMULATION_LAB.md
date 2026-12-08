@@ -5,7 +5,8 @@ affiliated with or endorsed by Synthetik Applied Technologies or the OpenFOAM Fo
 
 **Explosion Simulation Lab** is a Windows desktop program for explosives safety, teaching and research. It
 computes how the blast wave of a detonating charge travels, reflects and decays in free air, over the ground,
-around buildings and inside rooms, with a window in which the site is sketched to scale.
+around buildings and inside rooms, with a window in which the site is sketched to scale or built from rooms,
+windows and doors typed as numbers.
 
 It was written because blastFoam, the software of this repository, has no graphical interface and runs inside
 OpenFOAM on Linux. The program follows physical models and numerical methods that the
@@ -64,10 +65,20 @@ For any of the capabilities in the last three rows, use blastFoam itself.
 
 ## What the program adds
 
-A sketch of the site drawn to scale with the mouse; a TNT-equivalence table; a blast calculator with five
-handbook correlations; a single-degree-of-freedom estimate of the response of a reinforced-concrete wall or
-slab; the case study of Park et al. (2024); export to CSV, Excel, GIF and video; a teaching manual whose
-figures and numbers are computed by the program.
+- **A sketch of the site** drawn to scale with the mouse. A 3D case is cut at a chosen height as a building
+  plan is, and is shown beside its plan in perspective and in elevation (since version 1.1).
+- **A structure builder** (since version 1.1). Rooms with their walls, roof, windows, doors and vents, and free
+  walls, columns, slabs and polygon bodies, are typed as numbers and drawn at once in plan, elevation and
+  perspective with their dimensions. One button turns the structure into a 3D case with a mesh that fits the
+  walls and with its gauges. The structures are rigid in the calculation: a wall does not deform or fail, and a
+  panel that closes an opening is a plate that is removed when the blast has pushed it a set distance.
+- **A TNT-equivalence table** and **a blast calculator** with five handbook correlations, in free air or for a
+  charge on the ground.
+- **A single-degree-of-freedom estimate** of the response of a reinforced-concrete wall or slab, to which a wall
+  of a built structure can be sent.
+- **The case study** of Park et al. (2024).
+- **Export** to CSV, Excel, GIF and video.
+- **A teaching manual** whose figures and numbers are computed by the program, with two worked examples.
 
 ## Teaching and research tool
 
