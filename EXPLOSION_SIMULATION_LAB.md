@@ -42,7 +42,9 @@ Materials 18:34 (2024), <https://doi.org/10.1186/s40069-024-00663-2> (open acces
 The methods and their sources (the five-equation model of Allaire, Clerc and Kokh; the JWL equation of state;
 the HLLC, AUSM+ and Kurganov-Tadmor fluxes; Löhner's error estimator; the afterburn model of Miller; the blast
 correlations of Kinney and Graham, Brode, Henrych, Sadovsky and Mills; the structural-response method of Biggs
-and of UFC 3-340-02) are listed in the manual, with the open-source libraries the program is built on.
+and of UFC 3-340-02; the effects criteria of IATG 02.20 and IATG 01.80 of the United Nations and of DESR 6055.09
+of the US Department of Defense) are listed in the manual, with the open-source libraries the program is built
+on.
 
 ## What the program covers of blastFoam, and what it does not
 
@@ -66,16 +68,23 @@ For any of the capabilities in the last three rows, use blastFoam itself.
 ## What the program adds
 
 - **A sketch of the site** drawn to scale with the mouse. A 3D case is cut at a chosen height as a building
-  plan is, and is shown beside its plan in perspective and in elevation (since version 1.1).
+  plan is, and is shown beside its plan in perspective and in elevation (since version 1.1). Windows and doors
+  are cut through the walls and roofs and floors are drawn as slabs (since version 1.2).
 - **A structure builder** (since version 1.1). Rooms with their walls, roof, windows, doors and vents, and free
   walls, columns, slabs and polygon bodies, are typed as numbers and drawn at once in plan, elevation and
   perspective with their dimensions. One button turns the structure into a 3D case with a mesh that fits the
   walls and with its gauges. The structures are rigid in the calculation: a wall does not deform or fail, and a
   panel that closes an opening is a plate that is removed when the blast has pushed it a set distance.
 - **A TNT-equivalence table** and **a blast calculator** with five handbook correlations, in free air or for a
-  charge on the ground.
-- **A single-degree-of-freedom estimate** of the response of a reinforced-concrete wall or slab, to which a wall
-  of a built structure can be sent.
+  charge on the ground, in the open, in a closed room or in a vented room.
+- **Effects on people, windows and buildings** (since version 1.2), by published explosives-safety criteria
+  (IATG 02.20 and 01.80, DESR 6055.09), each named with its table: eardrum rupture, lung damage and lethality,
+  window breakage and the injuries it causes, damage to brick houses and un-strengthened buildings, and the
+  quantity distances.
+- **A single-degree-of-freedom estimate** of the response of a reinforced-concrete wall or slab. After a run
+  every wall, slab, window and door of the case is judged by itself and drawn in the colour of its damage, with
+  its deflection history, maps of the zones of injury and a video of the damage as it grows (since version
+  1.2). This judgement comes after the flow calculation, in which the structures stay rigid.
 - **The case study** of Park et al. (2024).
 - **Export** to CSV, Excel, GIF and video.
 - **A teaching manual** whose figures and numbers are computed by the program, with two worked examples.
